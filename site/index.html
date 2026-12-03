@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Envelope · Turn an address list into printed envelopes, one per guest.</title>
+<meta name="description" content="Turn an address list into printed envelopes, one per guest. An open-source agent skill and zero-dependency Node CLI. Six true sizes, labels and an RSVP list.">
+<link rel="canonical" href="https://isatimur.github.io/envelope-md/">
+<meta name="theme-color" content="#e9ece8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Envelope">
+<meta property="og:description" content="Turn an address list into printed envelopes, one per guest.">
+<meta property="og:url" content="https://isatimur.github.io/envelope-md/">
+<meta property="og:image" content="https://isatimur.github.io/envelope-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Envelope: three printed envelopes in the calligraphy, kraft and festive themes.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="stripe" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="envelope-md home">
+      <svg viewBox="0 0 26 18" aria-hidden="true"><rect x="1" y="1" width="24" height="16" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M1.5 2l11.5 8.5L24.500 2" fill="none" stroke="#c92a22" stroke-width="1.6"/></svg>
+      envelope-md
+    </a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#install">Install</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/envelope-md">GitHub</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Open-source agent skill · mail merge</p>
+        <h1>Turn an address list into printed envelopes, <em>one per guest.</em></h1>
+        <p class="lede">Give your coding agent a guest list. It writes the file, checks every address, and prints each envelope at true size, with the return address, the stamp box and the recipient where the post office wants it.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Install the skill</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/envelope-md">Read the source</a>
+        </div>
+        <p class="one-liner"><code>npx github:isatimur/envelope-md render guests.json</code></p>
+      </div>
+      <div class="hero-art">
+        <svg class="postmark" viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="52" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="60" cy="60" r="43" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M60 30l7.5 17 18.500 1.500-14 12 4.500 18-16.500-9.500-16.500 9.500 4.500-18-14-12 18.500-1.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <a class="env env-a" href="examples/wedding-guests-calligraphy.html"><img src="shots/calligraphy.jpg" width="1396" height="1010" alt="A wedding envelope in the calligraphy theme: a script name, a gold double frame and a sprig, with a return address and a stamp box."></a>
+        <a class="env env-b" href="examples/pen-pals-kraft.html"><img src="shots/kraft.jpg" width="1228" height="864" alt="An envelope in the kraft theme, addressed to Japan: typewriter type on brown paper with a wavy postmark."></a>
+        <a class="env env-c" href="examples/holiday-cards-festive.html"><img src="shots/festive.jpg" width="1108" height="842" alt="A holiday envelope in the festive theme: a candy-stripe border, holly and a red italic name."></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="What it does">
+    <div class="wrap">
+      <ul>
+        <li><b>True size.</b> DL, C5, C6, US #10, A7 and A2. The page is the envelope.</li>
+        <li><b>Where the post office wants it.</b> The address sits right of centre, clear of the stamp and the barcode zone.</li>
+        <li><b>Labels and an RSVP list.</b> Same list, three outputs: envelopes, label sheets and a reply tracker.</li>
+        <li><b>Five countries.</b> UK, US, German, French and Japanese address order. Honest limits below.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">Ask your agent</h2>
+      <blockquote class="ask">“Print envelopes for my wedding guest list. Calligraphy, A7, my address top left.”</blockquote>
+      <ol class="steps">
+        <li><h3>Hand over the list</h3><p>Paste names and addresses, or point at a CSV from your spreadsheet. The agent asks only for what is missing.</p></li>
+        <li><h3>Check and pick</h3><p>It checks every address, warns about odd postcodes, and shows your first envelope in each theme so you can choose.</p></li>
+        <li><h3>Print</h3><p>You get one HTML file with one page per guest. Print it at 100% on your envelopes, or save a PDF.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, layout and decoration. Every picture here is real engine output. Open one to see the whole list.</p>
+      <div class="themes">
+        <figure>
+          <a class="shot" href="examples/wedding-guests-calligraphy.html"><img src="shots/calligraphy.jpg" width="1396" height="1010" loading="lazy" alt="Calligraphy theme on an A7 envelope: script name, spaced capitals, gold frame, sprig."></a>
+          <figcaption><b>calligraphy</b>A flowing script name and a gold double frame. For weddings.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/party-invitations-minimal.html"><img src="shots/minimal.jpg" width="1664" height="834" loading="lazy" alt="Minimal theme on a DL envelope: a clean sans address with a blue rule, crop marks in the corners."></a>
+          <figcaption><b>minimal</b>A clean grotesque, one blue accent and crop marks. Shown with German address order.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/holiday-cards-festive.html"><img src="shots/festive.jpg" width="1108" height="842" loading="lazy" alt="Festive theme on an A2 envelope: candy-stripe border, holly, snowflakes and a red italic name."></a>
+          <figcaption><b>festive</b>Candy stripes, holly and a soft serif. For holiday cards.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/pen-pals-kraft.html"><img src="shots/kraft.jpg" width="1228" height="864" loading="lazy" alt="Kraft theme on a C6 envelope: typewriter type, stitched border and a rubber postmark on brown paper."></a>
+          <figcaption><b>kraft</b>Typewriter ink on brown paper, with a stitched border. Japanese order shown.</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="examples/small-business-corporate.html"><img src="shots/corporate.jpg" width="1824" height="794" loading="lazy" alt="Corporate theme on a US #10 envelope: navy monogram, serif name, teal rule."></a>
+          <figcaption><b>corporate</b>A navy monogram and a ruled address lane. For mailings.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="more" aria-labelledby="more-title">
+    <div class="wrap">
+      <h2 id="more-title">The same list, two more ways</h2>
+      <p class="section-lede">Label sheets for a stack of invitations. A reply tracker for the fridge door.</p>
+      <div class="more-grid">
+        <figure>
+          <a href="examples/wedding-guests-labels.html"><img src="shots/labels.jpg" width="1588" height="2246" loading="lazy" alt="An A4 sheet of 3 by 7 address labels in the calligraphy theme, ten filled and eleven empty."></a>
+          <figcaption><b>Labels.</b> 3×7 on A4, 3×10 on Letter and two more layouts. Skip the labels you already used.</figcaption>
+        </figure>
+        <figure>
+          <a href="examples/wedding-guests-tracker.html"><img src="shots/tracker.jpg" width="1588" height="2246" loading="lazy" alt="An RSVP tracker page: a ruled list of guests with yes and no tick boxes and a total at the foot."></a>
+          <figcaption><b>RSVP tracker.</b> Tick boxes, seats and notes. The totals come from your list.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="countries-title">
+    <div class="wrap countries">
+      <div>
+        <h2 id="countries-title">Address order, and where it stops</h2>
+        <p class="section-lede">The engine orders the lines for five countries. It does not look addresses up. It will warn when a postcode looks wrong, and it will not fix it.</p>
+        <table class="country-table">
+          <thead><tr><th>Country</th><th>Order</th></tr></thead>
+          <tbody>
+            <tr><td>UK</td><td>Name, street, TOWN in capitals, postcode on its own line.</td></tr>
+            <tr><td>US</td><td>Name, street, City, ST ZIP.</td></tr>
+            <tr><td>DE</td><td>Name, street, postcode then city.</td></tr>
+            <tr><td>FR</td><td>Name, street, postcode then CITY in capitals.</td></tr>
+            <tr><td>JP</td><td>Postcode, place, building, name with 様. Horizontal only.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="limits">
+        <h3>What it leaves out</h3>
+        <ul>
+          <li>A letter going abroad gets the country in capitals as the last line.</li>
+          <li>Any other country gets one plain order: street, postcode and city, country.</li>
+          <li>No vertical Japanese, no CEDEX, no state-name conversion, no address look-up.</li>
+          <li>Printers cannot reach the edge. Every mark stays 8 mm inside it.</li>
+          <li>Check the first print on plain paper held against an envelope.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="more" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/envelope-md
+/plugin install envelope-md@envelope-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/envelope-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/envelope-md render guests.json --out envelopes.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export needs Playwright, and is optional.</p>
+    </div>
+  </section>
+
+  <section id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Five invented guest lists on example streets. Open the pages the engine wrote from them.</p>
+      <ul class="examples">
+        <li><h3>Wedding guests</h3><p>Ten guests from a CSV, with replies and diets. A7, calligraphy.</p><p class="links"><a href="examples/wedding-guests-calligraphy.html">envelopes</a><a href="examples/wedding-guests-labels.html">labels</a><a href="examples/wedding-guests-tracker.html">tracker</a></p></li>
+        <li><h3>Holiday cards</h3><p>A US family card list, with two letters going abroad. A2, festive.</p><p class="links"><a href="examples/holiday-cards-festive.html">envelopes</a><a href="examples/holiday-cards-labels.html">labels</a><a href="examples/holiday-cards-tracker.html">tracker</a></p></li>
+        <li><h3>Small business mailing</h3><p>Twelve client letters from a bookkeeper. US #10, corporate.</p><p class="links"><a href="examples/small-business-corporate.html">envelopes</a><a href="examples/small-business-labels.html">labels</a><a href="examples/small-business-tracker.html">tracker</a></p></li>
+        <li><h3>Party invitations</h3><p>A garden party in German, with replies. DL, minimal.</p><p class="links"><a href="examples/party-invitations-minimal.html">envelopes</a><a href="examples/party-invitations-labels.html">labels</a><a href="examples/party-invitations-tracker.html">tracker</a></p></li>
+        <li><h3>International pen-pals</h3><p>Six letters to the US, Germany, France, Japan, Egypt and England. C6, kraft.</p><p class="links"><a href="examples/pen-pals-kraft.html">envelopes</a><a href="examples/pen-pals-labels.html">labels</a><a href="examples/pen-pals-tracker.html">tracker</a></p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">envelope-md</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/envelope-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

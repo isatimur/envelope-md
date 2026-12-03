@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/envelope-md/main/schema/envelope-md.schema.json",
+  "title": "Year-end client mailing",
+  "subtitle": "Tax organisers and letters, first week of January",
+  "theme": "corporate",
+  "size": "us10",
+  "country": "us",
+  "stamp": false,
+  "from": {
+    "name": "Pennywhistle & Reed Bookkeeping",
+    "line1": "200 Example Street, Suite 4",
+    "city": "Exampleton",
+    "region": "NY",
+    "postcode": "12345"
+  },
+  "recipients": [
+    { "name": "Grace Okonkwo", "line1": "Harbourlight Chandlery", "line2": "400 Sample Street, Suite 12", "city": "Exampleton", "region": "NY", "postcode": "12345", "group": "Retail" },
+    { "name": "Mateo Villanueva-Park", "line1": "Villanueva Park Dental", "line2": "18 Placeholder Plaza", "city": "Lakeview", "region": "OH", "postcode": "44001", "group": "Health" },
+    { "name": "Ingrid Solheim", "line1": "Solheim Timber Works", "line2": "9 Test Industrial Way", "city": "Cedar Falls", "region": "MN", "postcode": "55001", "group": "Trade" },
+    { "name": "Dara Mbeki", "line1": "Mbeki Cycles", "line2": "62 Example Parade", "city": "Riverbend", "region": "TX", "postcode": "75001", "group": "Retail" },
+    { "name": "Hollis Wren", "line1": "Wren & Alder Florists", "line2": "3 Sample Arcade", "city": "Stonebridge", "region": "CT", "postcode": "06001", "group": "Retail" },
+    { "name": "Yusuf Demir", "line1": "Demir Tiling", "line2": "88 Placeholder Road", "city": "Foxglove", "region": "OR", "postcode": "97001", "group": "Trade" },
+    { "name": "Priscilla Vance", "line1": "Vance Veterinary Clinic", "line2": "5 Test Meadow", "city": "Maple Hollow", "region": "ME", "postcode": "04001", "group": "Health" },
+    { "name": "Anselm Kowalczyk", "line1": "Kowalczyk Print Shop", "line2": "21 Example Alley", "city": "Harbor Point", "region": "WA", "postcode": "98001", "group": "Trade" },
+    { "name": "Noor Haddad", "line1": "Haddad Tea Room", "line2": "7 Sample Square", "city": "Exampleton", "region": "NY", "postcode": "12346", "group": "Hospitality" },
+    { "name": "Bertrand Achterberg", "line1": "Achterberg Surveyors", "line2": "140 Placeholder Heights", "city": "Pinecrest", "region": "VT", "postcode": "05001", "group": "Professional" },
+    { "name": "Lydia Fairweather", "line1": "Fairweather Physio", "line2": "12 Test Gardens", "city": "Lakeview", "region": "OH", "postcode": "44002", "group": "Health" },
+    { "name": "Casimir Odum", "line1": "Odum Boatyard", "line2": "1 Example Quay", "city": "Harbor Point", "region": "WA", "postcode": "98002", "group": "Trade" }
+  ]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Envelope social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #e9ece8; color: #0f1a2e; font-family: "Instrument Serif", Georgia, serif; position: relative; }
+  .stripe { position: absolute; left: 0; right: 0; height: 18px; background: repeating-linear-gradient(135deg, #c92a22 0 14px, #fff 14px 24px, #1a3d8f 24px 38px, #fff 38px 48px); }
+  .top { top: 0; } .bottom { bottom: 0; }
+  .copy { position: absolute; left: 76px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+  .name { font: 500 24px/1 "DM Mono", ui-monospace, Menlo, monospace; color: #c92a22; letter-spacing: .06em; }
+  h1 { font-weight: 400; font-size: 132px; line-height: .9; letter-spacing: -.02em; }
+  p { font-size: 42px; line-height: 1.1; color: #4e5a6c; max-width: 520px; }
+  p em { color: #c92a22; }
+  .env { position: absolute; background: #fff; box-shadow: 0 3px 6px rgba(15,26,46,.12), 0 30px 56px rgba(15,26,46,.28); }
+  .a { width: 470px; right: 60px; top: 66px; transform: rotate(4deg); }
+  .b { width: 420px; right: 250px; top: 214px; transform: rotate(-3.5deg); }
+  .c { width: 340px; right: 40px; top: 360px; transform: rotate(2deg); }
+</style>
+</head>
+<body>
+  <div class="stripe top"></div>
+  <div class="copy">
+    <div class="name">envelope-md</div>
+    <h1>Envelope</h1>
+    <p>Turn an address list into printed envelopes, <em>one per guest.</em></p>
+  </div>
+  <img class="env a" src="../../site/shots/calligraphy.jpg" alt="">
+  <img class="env b" src="../../site/shots/kraft.jpg" alt="">
+  <img class="env c" src="../../site/shots/festive.jpg" alt="">
+  <div class="stripe bottom"></div>
+</body>
+</html>

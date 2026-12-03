@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/envelope-md/main/schema/envelope-md.schema.json",
+  "title": "Pen-pal letters",
+  "subtitle": "Spring round",
+  "theme": "kraft",
+  "size": "c6",
+  "country": "uk",
+  "stamp": true,
+  "from": {
+    "name": "Tabitha Greaves",
+    "line1": "5 Sample Close",
+    "city": "Brookmere",
+    "postcode": "zz9 1ab"
+  },
+  "recipients": [
+    { "name": "Ms Jordan Ellery", "line1": "212 Example Street", "line2": "Apt 7", "city": "Exampleton", "region": "NY", "postcode": "12345", "country": "USA", "group": "New York" },
+    { "name": "Herr Lukas Brandl", "line1": "Beispielgasse 4", "city": "Musterstadt", "postcode": "12345", "country": "Germany", "group": "Germany" },
+    { "name": "Mme Camille Roussel", "line1": "8 allée de l'Exemple", "city": "Ville-Exemple", "postcode": "12345", "country": "France", "group": "France" },
+    { "name": "田中 美咲", "line1": "見本町1-2-3", "line2": "サンプル荘 101", "city": "例示市", "region": "架空県", "postcode": "1234567", "country": "Japan", "group": "Japan" },
+    { "name": "ليلى حسن", "line1": "٧ شارع المثال", "city": "القاهرة", "postcode": "12345", "country": "Egypt", "group": "Egypt" },
+    { "name": "Ms Eleanor Whitcombe", "line1": "Rose Cottage, Test Lane", "city": "Harcombe", "postcode": "ZZ3 3GH", "group": "England" }
+  ]
+}

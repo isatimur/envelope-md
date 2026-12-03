@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="de" dir="ltr" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gartenfest für Lena</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&amp;display=swap">
+<style>
+@page{size:210mm 297mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#cfd1d0;min-height:100vh;padding:40px 16px}
+.pages{display:flex;flex-direction:column;align-items:center;gap:28px}
+.pages.grid{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:44px 36px}
+.env,.sheet{position:relative;flex:none;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--body);
+  box-shadow:0 1px 2px rgba(0,0,0,.12),0 18px 40px rgba(0,0,0,.2);overflow-wrap:anywhere}
+.sheet{background:#fff}
+.env.ink-only{background:none !important;box-shadow:0 0 0 .3mm rgba(0,0,0,.25)}
+.deco{position:absolute;left:0;top:0;display:block;pointer-events:none}
+.ret,.addr,.label{position:absolute}
+.ret{font-size:calc(var(--scale,1)*var(--ret-size,8pt));line-height:1.35;overflow:hidden}
+.addr{display:flex;flex-direction:column;justify-content:center;font-size:calc(var(--scale,1)*var(--addr-size,12pt));line-height:1.35;overflow:hidden}
+.lines{width:100%}
+.lines p{margin:0}
+.stamp{position:absolute;display:flex;align-items:flex-end;justify-content:center;padding-bottom:1.6mm;
+  border:.3mm dashed var(--faint);color:var(--faint);font:500 6pt/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
+.labels-grid{position:absolute;display:grid}
+.label{position:relative;display:flex;flex-direction:column;justify-content:center;padding:2.4mm 4mm;overflow:hidden;
+  font-size:calc(var(--scale,1)*var(--label-size,9.5pt));line-height:1.3;outline:.2mm dashed rgba(0,0,0,.16);outline-offset:-.1mm}
+.label.empty{outline-color:rgba(0,0,0,.07)}
+.tracker{display:flex;flex-direction:column;padding:14mm 12mm 12mm}
+.t-head{display:flex;align-items:flex-end;justify-content:space-between;gap:8mm;padding-bottom:3.5mm;margin-bottom:3mm;border-bottom:.5mm solid var(--ink)}
+.t-title{font-family:var(--display);font-size:20pt;line-height:1.1;font-weight:var(--display-weight,600)}
+.t-sub{font-size:9pt;color:var(--muted);margin-top:1.2mm}
+.t-page{font:500 7.5pt/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.t-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:8.6pt}
+.t-table th{font:600 6.6pt/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:start;padding:0 1.5mm 2mm;border-bottom:.25mm solid var(--ink)}
+.t-table td{height:9.4mm;padding:0 1.5mm;border-bottom:.2mm solid var(--rule);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
+.t-table td.num,.t-table th.num{text-align:center}
+.t-table td.idx{font-family:var(--mono);font-size:7pt;color:var(--muted)}
+.t-table td.who{font-weight:600}
+.t-table td.note{color:var(--muted);font-size:8pt}
+.box{display:inline-block;width:2.9mm;height:2.9mm;border:.3mm solid var(--ink);margin-inline-end:1mm;vertical-align:-.5mm;position:relative}
+.box.on{background:var(--accent);border-color:var(--accent)}
+.box.on::after{content:"";position:absolute;left:.7mm;top:.15mm;width:.8mm;height:1.5mm;border:solid #fff;border-width:0 .3mm .3mm 0;transform:rotate(45deg)}
+.rs{margin-inline-end:2.2mm}
+.rs.maybe{font-style:italic;color:var(--muted)}
+.t-sum{margin-top:auto;padding-top:4mm;display:flex;flex-wrap:wrap;gap:2mm 7mm;font:500 7.6pt/1.2 var(--mono);color:var(--ink);border-top:.5mm solid var(--ink)}
+.t-sum b{font-weight:700;font-size:11pt;margin-inline-end:1mm;font-family:var(--display)}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{background:none;padding:0;margin:0;min-height:0}
+  .pages{display:block}
+  .env,.sheet{box-shadow:none;margin:0;break-after:page;page-break-after:always}
+  .env.ink-only{box-shadow:none}
+  .pages>:last-child{break-after:auto;page-break-after:auto}
+  .label,.label.empty{outline:none}
+}
+
+.theme-minimal{--paper:#f6f6f3;--ink:#111214;--accent:#2338ff;--faint:#8b8e96;--muted:#6a6d75;--rule:#dcdcd7;
+  --body:"Hanken Grotesk","Helvetica Neue",Arial,"Hiragino Sans","Noto Sans JP","Geeza Pro","Noto Sans Arabic",sans-serif;
+  --display:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--mono:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--display-weight:600;
+  --addr-size:11.5pt;--ret-size:7.2pt;--label-size:9.5pt}
+.theme-minimal .addr{text-align:start;font-weight:400;line-height:1.42}
+.theme-minimal .l-name{font-weight:600;font-size:1.2em;letter-spacing:-.01em;margin-bottom:.28em}
+.theme-minimal .l-country{margin-top:.6em;font-size:.68em;letter-spacing:.26em;font-weight:600;color:var(--accent)}
+.theme-minimal .ret{text-transform:uppercase;letter-spacing:.13em;font-weight:500;line-height:1.5;color:var(--muted)}
+.theme-minimal .ret .l-name{font-weight:700;color:var(--ink);margin:0 0 .2em;font-size:1em;letter-spacing:.13em}
+.theme-minimal .stamp{border:.2mm solid var(--ink);color:var(--ink);font-weight:600;font-size:5.4pt;letter-spacing:.2em}
+.theme-minimal .label{text-align:start}
+.theme-minimal .label .l-name{font-size:1.08em}
+.theme-minimal .t-title{letter-spacing:-.02em;font-size:22pt}
+.theme-minimal .t-table th{color:var(--accent)}
+
+</style>
+<script>(function(){function fit(){var bad=0,min=1;document.querySelectorAll('.addr,.ret,.label').forEach(function(b){var inner=b.firstElementChild;if(!inner)return;var cs=getComputedStyle(b);function over(){var h=b.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);var w=b.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);return inner.offsetHeight>h+1||inner.scrollWidth>w+1;}var s=1;b.style.setProperty('--scale','1');while(over()&&s>0.5){s=Math.round((s-0.04)*100)/100;b.style.setProperty('--scale',String(s));}if(over())bad++;if(s<min)min=s;});document.documentElement.setAttribute('data-min-scale',String(min));document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+document.addEventListener('DOMContentLoaded',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</head>
+<body>
+<main class="pages">
+<section class="sheet labels theme-minimal" style="width:210mm;height:297mm"><div class="labels-grid" style="left:7.2mm;top:15.15mm;grid-template-columns:repeat(3,63.5mm);grid-auto-rows:38.1mm;column-gap:2.5mm;row-gap:0mm"><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Familie Hartmann</p><p class="l-line" dir="auto">Musterstraße 14</p><p class="l-line" dir="auto">12345 Musterstadt</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Frau Dr. Ines Weidemann</p><p class="l-line" dir="auto">Beispielallee 9</p><p class="l-line" dir="auto">Hinterhaus</p><p class="l-line" dir="auto">12346 Musterstadt</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Herr Matthias Kühne</p><p class="l-line" dir="auto">Probeweg 22</p><p class="l-line" dir="auto">23456 Beispieldorf</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Familie Özdemir</p><p class="l-line" dir="auto">Testgasse 5</p><p class="l-line" dir="auto">12345 Musterstadt</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Frau Svenja Lorenz</p><p class="l-line" dir="auto">Beispielstraße 31</p><p class="l-line" dir="auto">12347 Musterstadt</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Opa Friedrich</p><p class="l-line" dir="auto">Seniorenweg 2</p><p class="l-line" dir="auto">Haus Abendsonne</p><p class="l-line" dir="auto">23456 Beispieldorf</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Familie Nakamura-Vogel</p><p class="l-line" dir="auto">Probestraße 8</p><p class="l-line" dir="auto">12348 Musterstadt</p></div></div></div><div class="label"><div class="lines-wrap"><div class="lines"><p class="l-name" dir="auto">Herr Pieter van der Linden</p><p class="l-line" dir="auto">Kanaalstraat 4</p><p class="l-line" dir="auto">1234 AB Voorbeeldstad</p><p class="l-country" dir="auto">NETHERLANDS</p></div></div></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div><div class="label empty"></div></div></section>
+</main>
+</body>
+</html>

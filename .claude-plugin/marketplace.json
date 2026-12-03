@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "envelope-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn an address list into printed envelopes, one per guest. Install via /plugin marketplace add isatimur/envelope-md or npx skills add isatimur/envelope-md.",
+  "plugins": [
+    {
+      "name": "envelope-md",
+      "source": "./",
+      "description": "envelope-md skill: address list or CSV → validate → theme previews → print-ready envelopes, labels and an RSVP list.",
+      "homepage": "https://isatimur.github.io/envelope-md/",
+      "license": "MIT",
+      "keywords": ["envelope", "mail-merge", "print", "pdf", "agent-skill"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "envelope-md",
+  "displayName": "Envelope",
+  "version": "0.1.0",
+  "description": "Turn an address list into printed envelopes, one per guest. Envelopes at true size, address labels and an RSVP list, from a list or a CSV. Install: /plugin marketplace add isatimur/envelope-md.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/envelope-md/",
+  "repository": "https://github.com/isatimur/envelope-md",
+  "license": "MIT",
+  "keywords": ["envelope", "mail-merge", "print", "pdf", "agent-skill", "claude-code", "claude-skill"]
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/envelope-md/main/schema/envelope-md.schema.json",
+  "title": "Holiday cards",
+  "subtitle": "Post by 12 December",
+  "theme": "festive",
+  "size": "a2",
+  "country": "us",
+  "stamp": true,
+  "from": {
+    "name": "The Whitlock-Reyes Family",
+    "line1": "27 Example Boulevard",
+    "city": "Pinecrest",
+    "region": "VT",
+    "postcode": "05001"
+  },
+  "recipients": [
+    { "name": "Nana Odessa Whitlock", "line1": "8 Sample Court", "city": "Maple Hollow", "region": "ME", "postcode": "04001", "group": "Family", "party": 1 },
+    { "name": "Uncle Desmond and Aunt Corinne", "line1": "310 Placeholder Street", "line2": "Unit 2", "city": "Lakeview", "region": "OH", "postcode": "44001", "group": "Family", "party": 2 },
+    { "name": "The Abernathy-Soto Family", "line1": "55 Example Lane", "city": "Cedar Falls", "region": "MN", "postcode": "55001", "group": "Neighbours", "party": 4 },
+    { "name": "Mr Lucian Pembroke", "line1": "1 Test Terrace", "city": "Harbor Point", "region": "WA", "postcode": "98001", "group": "Friends", "party": 1 },
+    { "name": "Ms Winifred Okoro", "line1": "902 Sample Avenue", "line2": "Apt 3C", "city": "Riverbend", "region": "TX", "postcode": "75001", "group": "Friends", "party": 1 },
+    { "name": "Dr Tomasz and Mrs Beata Nowicki", "line1": "14 Placeholder Way", "city": "Stonebridge", "region": "CT", "postcode": "06001", "group": "Colleagues", "party": 2 },
+    { "name": "Auntie Maeve Fitzgerald", "line1": "6 Example Row", "city": "Brookmere", "country": "United Kingdom", "postcode": "zz9 3xy", "group": "Family", "party": 1 },
+    { "name": "Herr Jonas Albrecht", "line1": "Beispielweg 12", "city": "Musterhausen", "postcode": "12345", "country": "Germany", "group": "Friends", "party": 1 },
+    { "name": "The Ferreira Twins", "line1": "77 Sample Drive", "city": "Pinecrest", "region": "VT", "postcode": "05001", "group": "Neighbours", "party": 2 },
+    { "name": "Ms Amara Castellanos", "line1": "4 Test Boulevard", "line2": "Suite 110", "city": "Foxglove", "region": "OR", "postcode": "97001", "group": "Colleagues", "party": 1 }
+  ]
+}

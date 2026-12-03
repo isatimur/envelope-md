@@ -1,0 +1,26 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/envelope-md/main/schema/envelope-md.schema.json",
+  "title": "Gartenfest für Lena",
+  "subtitle": "Samstag, 12. September, ab 15 Uhr",
+  "theme": "minimal",
+  "size": "dl",
+  "lang": "de",
+  "country": "de",
+  "stamp": true,
+  "from": {
+    "name": "Familie Brandt-Ostermann",
+    "line1": "Beispielweg 3",
+    "city": "Musterstadt",
+    "postcode": "12345"
+  },
+  "recipients": [
+    { "name": "Familie Hartmann", "line1": "Musterstraße 14", "city": "Musterstadt", "postcode": "12345", "party": 3, "rsvp": "yes" },
+    { "name": "Frau Dr. Ines Weidemann", "line1": "Beispielallee 9", "line2": "Hinterhaus", "city": "Musterstadt", "postcode": "12346", "party": 1, "rsvp": "yes" },
+    { "name": "Herr Matthias Kühne", "line1": "Probeweg 22", "city": "Beispieldorf", "postcode": "23456", "party": 2, "rsvp": "no", "note": "Verreist" },
+    { "name": "Familie Özdemir", "line1": "Testgasse 5", "city": "Musterstadt", "postcode": "12345", "party": 4, "rsvp": "pending" },
+    { "name": "Frau Svenja Lorenz", "line1": "Beispielstraße 31", "city": "Musterstadt", "postcode": "12347", "party": 2, "rsvp": "maybe" },
+    { "name": "Opa Friedrich", "line1": "Seniorenweg 2", "line2": "Haus Abendsonne", "city": "Beispieldorf", "postcode": "23456", "party": 1, "rsvp": "yes", "note": "Braucht eine Mitfahrgelegenheit" },
+    { "name": "Familie Nakamura-Vogel", "line1": "Probestraße 8", "city": "Musterstadt", "postcode": "12348", "party": 3, "rsvp": "pending" },
+    { "name": "Herr Pieter van der Linden", "line1": "Kanaalstraat 4", "city": "Voorbeeldstad", "postcode": "1234 AB", "country": "Netherlands", "party": 2, "rsvp": "pending" }
+  ]
+}

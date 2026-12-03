@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/envelope-md/main/schema/envelope-md.schema.json",
+  "title": "Imogen and Rafael: wedding guests",
+  "subtitle": "Saturday 6 June · replies by 1 May",
+  "theme": "calligraphy",
+  "size": "a7",
+  "country": "uk",
+  "stamp": true,
+  "ornament": true,
+  "from": {
+    "name": "Imogen Hale & Rafael Moreau",
+    "line1": "14 Example Gardens",
+    "city": "Fernbury",
+    "postcode": "ZZ1 4AB"
+  },
+  "recipientsFile": "wedding-guests.csv"
+}
