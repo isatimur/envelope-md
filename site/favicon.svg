@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <title>envelope-md</title>
-  <rect x="4" y="12" width="56" height="40" rx="4" fill="#ffffff" stroke="#0f1a2e" stroke-width="4"/>
-  <path d="M6 15l26 21 26-21" fill="none" stroke="#c92a22" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M4 46h56" stroke="#1a3d8f" stroke-width="4"/>
+  <rect x="4" y="12" width="56" height="40" rx="4" fill="#d6bf98" stroke="#2a1c10" stroke-width="4"/>
+  <path d="M6 15l26 21 26-21" fill="none" stroke="#2a1c10" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="32" cy="36" r="9" fill="#8a2a1e"/>
 </svg>

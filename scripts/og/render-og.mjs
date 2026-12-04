@@ -11,7 +11,7 @@ import { loadPlaywright } from '../load-playwright.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..', '..');
-const ICON_BG = '#e9ece8';
+const ICON_BG = '#d6bf98';
 
 const { chromium } = loadPlaywright();
 const browser = await chromium.launch();
