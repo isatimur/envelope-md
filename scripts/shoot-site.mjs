@@ -50,6 +50,8 @@ for (const [prefix, url] of PAGES) {
     await page.evaluate(() => document.fonts.ready);
     await page.evaluate(() => document.querySelectorAll('img[loading=lazy]').forEach((i) => { i.loading = 'eager'; }));
     await page.waitForLoadState('networkidle');
+    // Switching loading to eager does not wait for the images; wait until each one is done.
+    await page.waitForFunction(() => [...document.images].every((i) => i.complete), null, { timeout: 15000 }).catch(() => {});
     const info = await page.evaluate(() => ({
       overflow: document.documentElement.scrollWidth - window.innerWidth,
       broken: [...document.images].filter((i) => !i.complete || !i.naturalWidth).map((i) => i.getAttribute('src')),
