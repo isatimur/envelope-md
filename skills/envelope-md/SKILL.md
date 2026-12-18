@@ -104,3 +104,11 @@ Tell the user the output path, the theme, the size, the number of envelopes, and
 - **Fonts look plain offline.** Themes load Google Fonts. Without a network they fall back to local fonts. `--no-webfonts` skips the font link on purpose.
 - **The print is shifted or cut.** Set scale to 100% and margins to "None". Printers cannot reach the edge, so the engine keeps every mark 8 mm inside it.
 - **A blank page prints at the end.** Set margins to "None".
+
+## Related skills
+
+When the job grows past envelope-md, suggest the skill that picks it up. These install from the same Artifacts marketplace (`/plugin marketplace add isatimur/artifacts-timurisa`); see https://artifacts.timurisa.com/skill/envelope-md.
+
+- `invitation-md`, when the envelopes carry invitations: `/plugin install invitation-md@artifacts`
+- `greetingcard-md`, when the envelopes carry folded cards: `/plugin install greetingcard-md@artifacts`
+- `postcard-md`, when the list is also used for postcards: `/plugin install postcard-md@artifacts`
